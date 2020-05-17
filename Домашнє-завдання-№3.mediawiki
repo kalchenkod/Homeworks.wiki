@@ -16,7 +16,6 @@
 
 *SaveStatistics() - Запис всіх отриманих результатів статистичної аналітики в файл із розширенням json.
 
-[[File:AirlinesADT.png|link= https://github.com/Danil1702/Homeworks/blob/master/docs/diagrams]]
 ----
 
 *''Airlines ADT''
@@ -38,5 +37,7 @@
 *NearbyAirportsSearch() - Пошук аєропортів в радіусі 50 км від заданого міста. Збереження результатів пошуку.
 
 *AvailablesRoutesSearch() - Пошук доступних маршрутів зі вказаного аєропорту та визначення середньої кількості рейсів на день в цих напрямках. Збереження результатів пошуку.
+----
+Діаграми класів доступні за посиланням: https://github.com/Danil1702/Homeworks/tree/master/docs/diagrams
 
 
