@@ -16,7 +16,7 @@
 
 *SaveStatistics() - Запис всіх отриманих результатів статистичної аналітики в файл із розширенням json.
 
-[[File:AirlinesADT.png|link= docs/diagrams/AirlinesADT.png]]
+[[File:AirlinesADT.png|link= https://github.com/Danil1702/Homeworks/blob/master/docs/diagrams/StatisticsADT.png|caption]]
 ----
 
 *''Airlines ADT''
