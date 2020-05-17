@@ -1,1 +1,0 @@
-![](Homeworks/docs/diagrams/AirlinesADT.png)
